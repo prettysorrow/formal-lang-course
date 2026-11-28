@@ -1,0 +1,8 @@
+# Generated from QueryLanguage.g4.
+QueryLanguage.interp
+QueryLanguage.tokens
+QueryLanguageLexer.interp
+QueryLanguageLexer.py
+QueryLanguageLexer.tokens
+QueryLanguageParser.py
+QueryLanguageListener.py

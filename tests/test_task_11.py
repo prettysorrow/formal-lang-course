@@ -24,6 +24,7 @@ from project.task11 import nodes_count, program_to_tree, tree_to_program
         let p = q ^ [0..]
         let result = return u, v where u reachable from v in g by p
         """,
+        "let g is graph <EOF>",
     ],
 )
 def test_program_roundtrip(program):
@@ -46,6 +47,8 @@ def test_program_roundtrip(program):
         "let g is graph unexpected",
         "LET g is graph",
         "let g is graph #",
+        "let g is graph <EOF> let h is graph",
+        "let g is graph <EOF> <EOF>",
     ],
 )
 def test_invalid_programs(program):

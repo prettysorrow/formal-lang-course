@@ -1,7 +1,7 @@
 grammar QueryLanguage;
 
 prog
-    : stmt*
+    : stmt* EOF_MARKER? EOF
     ;
 
 stmt
@@ -102,6 +102,6 @@ RBRACKET  : ']' ;
 RPAREN    : ')' ;
 
 WS : [ \t\r\n]+ -> skip ;
-EOF_MARKER : '<EOF>' -> skip ;
 
+EOF_MARKER : '<EOF>' ;
 INVALID_CHAR : . ;

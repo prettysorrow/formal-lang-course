@@ -9,6 +9,7 @@ authors = [
 ]
 dependencies = [
     "antlr4-python3-runtime>=4.13.1",
+    "antlr4-tools>=0.2.1",
     "cfpq-data>=4.0.3",
     "networkx>=3.2.1",
     "pre-commit>=3.8.0",
